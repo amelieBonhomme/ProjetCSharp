@@ -1,0 +1,15 @@
+D:\cours_package\project\bachelor\ProjetCSharp\bin\Debug\net10.0\ProjetCSharp.exe
+D:\cours_package\project\bachelor\ProjetCSharp\bin\Debug\net10.0\ProjetCSharp.deps.json
+D:\cours_package\project\bachelor\ProjetCSharp\bin\Debug\net10.0\ProjetCSharp.runtimeconfig.json
+D:\cours_package\project\bachelor\ProjetCSharp\bin\Debug\net10.0\ProjetCSharp.dll
+D:\cours_package\project\bachelor\ProjetCSharp\bin\Debug\net10.0\ProjetCSharp.pdb
+D:\cours_package\project\bachelor\ProjetCSharp\obj\Debug\net10.0\ProjetCSharp.GeneratedMSBuildEditorConfig.editorconfig
+D:\cours_package\project\bachelor\ProjetCSharp\obj\Debug\net10.0\ProjetCSharp.AssemblyInfoInputs.cache
+D:\cours_package\project\bachelor\ProjetCSharp\obj\Debug\net10.0\ProjetCSharp.AssemblyInfo.cs
+D:\cours_package\project\bachelor\ProjetCSharp\obj\Debug\net10.0\ProjetCSharp.csproj.CoreCompileInputs.cache
+D:\cours_package\project\bachelor\ProjetCSharp\obj\Debug\net10.0\ProjetCSharp.sourcelink.json
+D:\cours_package\project\bachelor\ProjetCSharp\obj\Debug\net10.0\ProjetCSharp.dll
+D:\cours_package\project\bachelor\ProjetCSharp\obj\Debug\net10.0\refint\ProjetCSharp.dll
+D:\cours_package\project\bachelor\ProjetCSharp\obj\Debug\net10.0\ProjetCSharp.pdb
+D:\cours_package\project\bachelor\ProjetCSharp\obj\Debug\net10.0\ProjetCSharp.genruntimeconfig.cache
+D:\cours_package\project\bachelor\ProjetCSharp\obj\Debug\net10.0\ref\ProjetCSharp.dll

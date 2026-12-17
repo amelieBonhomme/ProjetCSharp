@@ -1,1 +1,5 @@
-﻿Console.WriteLine("Hello, World!");
+﻿using ProjetCSharp.Views;
+
+MenuPrincipal menu = new MenuPrincipal();
+
+menu.Afficher();
